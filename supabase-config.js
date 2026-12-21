@@ -2,6 +2,6 @@
 // Paste your Supabase Project URL and Publishable key (or legacy anon key) below.
 // NEVER put a service_role / secret key in this file.
 window.PORTFOLIO_SUPABASE = {
-  url: "YOUR-SUPABASE-PROJECT-URL",
-  anonKey: "YOUR-SUPABASE-PUBLISHABLE-KEY"
+  url: "https://kbhvjzqomczmsgfrqhyd.supabase.co",
+  anonKey: "sb_publishable_yZasLAxCAoNO-NzD_Q7-Lg_1iJbP-G6"
 };
